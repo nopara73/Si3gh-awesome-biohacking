@@ -29,6 +29,7 @@ This repository is a awesome collection about Biohacking.
 - [Lodon biohackspace](https://biohackspace.org/)
 - [Biohack Academy](https://github.com/biohackacademy)
 - [Biohacking Brasil](http://www.biohackingbrasil.com.br/)
+- [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
 
 ##### Bugs
 
